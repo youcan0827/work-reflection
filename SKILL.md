@@ -20,7 +20,7 @@ description: |
 
 仕事でのミス再発防止スキル。Obsidianの以下パスに弱点ログを蓄積・参照する：
 
-**Vault パス**: `/Users/yoshinomukanou/Library/Mobile Documents/iCloud~md~obsidian/Documents/日記`
+**Vault パス**: `YOUR_OBSIDIAN_VAULT_PATH` ← セットアップ時にあなたのVaultパスに書き換えてください（README参照）
 
 **フォルダ構成**:
 ```
