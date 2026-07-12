@@ -1,0 +1,16 @@
+{
+  "name": "work-reflection",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "仕事のミス再発防止スキル + 毎朝のリフレクションメール自動送信",
+  "scripts": {
+    "morning": "node scripts/morning-reflection.mjs",
+    "morning:send": "node scripts/morning-reflection.mjs --send",
+    "login": "node scripts/morning-reflection.mjs --login",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

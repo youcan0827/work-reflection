@@ -1,0 +1,13 @@
+# 機密情報・個人設定（コミット禁止）
+.env
+.tokens/
+
+# 実行ログ・送信履歴
+logs/
+
+# Node.js
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
