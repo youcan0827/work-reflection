@@ -1,4 +1,4 @@
-# 朝のリフレクションメールの自動実行を停止（タスク削除）する
+﻿# 朝のリフレクションメールの自動実行を停止（タスク削除）する
 # 実行方法: PowerShell で  .\setup\unregister-task.ps1
 # 一時停止だけなら: Disable-ScheduledTask -TaskName work-reflection-morning-email
 

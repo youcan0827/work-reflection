@@ -1,4 +1,4 @@
-# 朝のリフレクションメールを平日9:00(JST)に自動実行するタスクを登録する
+﻿# 朝のリフレクションメールを平日9:00(JST)に自動実行するタスクを登録する
 # 実行方法: PowerShell で  .\setup\register-task.ps1
 # 前提: .env の設定と `node scripts/morning-reflection.mjs --login` が完了していること
 
