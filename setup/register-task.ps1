@@ -18,8 +18,11 @@ $trigger = New-ScheduledTaskTrigger -Weekly `
     -DaysOfWeek Monday, Tuesday, Wednesday, Thursday, Friday -At 09:00
 
 # StartWhenAvailable: 9:00 に PC がオフ/スリープだった場合、起動後すみやかに実行する
+# AllowStartIfOnBatteries: バッテリー駆動のノートPCでも実行する（Windows既定では開始されない）
 $settings = New-ScheduledTaskSettingsSet `
     -StartWhenAvailable `
+    -AllowStartIfOnBatteries `
+    -DontStopIfGoingOnBatteries `
     -DontStopOnIdleEnd `
     -ExecutionTimeLimit (New-TimeSpan -Minutes 10)
 
